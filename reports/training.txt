@@ -1,0 +1,40 @@
+Always clear every return → accuracy 98%, issues found 0/200
+60,000 synthetic returns, 1,200 discrepancies
+ prior_orders  prior_returns  serial_diff  serial_unknown  image_similarity  issue
+           15             10            0               0              0.85      0
+           16              7            0               0              0.73      0
+            7              3            0               1              0.88      0
+           11              5            0               0              0.73      0
+           13              2            0               0              0.74      0
+Train        30,000 rows     2025-01-01 to 2025-04-08
+Calibration  10,000 rows     2025-04-16 to 2025-05-13
+Validation   10,000 rows     2025-05-21 to 2025-06-17
+Test         10,000 rows     2025-06-25 to 2025-07-22
+Validation • same review budget
+                reviews  found  matches_held  missed  precision_%  recall_%  net_rs     AP
+Rule                500    135           365      65         27.0      67.5  110000  0.435
+History only        500     29           471     171          5.8      14.5    4000  0.036
+Pickup checks       500    140           360      60         28.0      70.0  115000  0.586
+Checks + photo      500    146           354      54         29.2      73.0  121000  0.626
+All inputs          500    146           354      54         29.2      73.0  121000  0.631
+Cost-based threshold 5.00%    Locked live threshold 5.00%
+Test • ranking comparison
+                reviews  found  matches_held  missed  precision_%  recall_%  net_rs     AP
+Rule                500    135           365      65         27.0      67.5  110000  0.403
+History only        500     26           474     174          5.2      13.0    1000  0.035
+Pickup checks       500    148           352      52         29.6      74.0  123000  0.582
+Checks + photo      500    151           349      49         30.2      75.5  126000  0.635
+All inputs          500    152           348      48         30.4      76.0  127000  0.649
+Test • live simulation using one frozen cutoff
+ reviews  found  matches_held  missed  precision_%  recall_%  net_rs
+     385    150           235      50         39.0      75.0  130750
+Test • mean predicted risk vs observed fraction
+                   n  avg_risk  actual_rate
+(-0.001, 0.01]  7963    0.0033       0.0033
+(0.01, 0.05]    1652    0.0187       0.0145
+(0.05, 0.1]      111    0.0691       0.0450
+(0.1, 0.25]       82    0.1673       0.2561
+(0.25, 0.5]       71    0.3593       0.4366
+(0.5, 1.0]       121    0.8051       0.7686
+Brier score 0.0105 (smaller is better)
+Verified exported predictions against all 10,000 test cases.

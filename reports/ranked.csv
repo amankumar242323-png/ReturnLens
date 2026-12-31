@@ -1,0 +1,8 @@
+rank,id,probability,route,serial_check,in_top_k
+1,TEST-103,0.986528076,Delivery review,Different,1
+2,TEST-102,0.980723645,Warehouse QC,Unknown,1
+3,TEST-101,0.821551602,Warehouse QC,Different,1
+4,TEST-106,0.018838575,Verify pickup,Unknown,0
+5,TEST-105,0.00944587,Warehouse QC,Match,0
+6,TEST-104,0.007205948,Warehouse QC,Unknown,0
+7,TEST-100,0.001157341,Fast refund,Match,0

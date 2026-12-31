@@ -1,0 +1,9 @@
+*
+!requirements.txt
+!backend/
+!backend/*.py
+!dist/
+!dist/*
+!reports/
+!reports/model.json
+**/__pycache__

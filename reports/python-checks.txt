@@ -1,0 +1,19 @@
+test_demo_delete_protected (test_workflow.Api.test_demo_delete_protected) ... ok
+test_home_and_health (test_workflow.Api.test_home_and_health) ... ok
+test_local_origin_and_content_checks (test_workflow.Api.test_local_origin_and_content_checks) ... ok
+test_malformed_evidence (test_workflow.Api.test_malformed_evidence) ... ok
+test_reject_bad_inputs_and_targets (test_workflow.Api.test_reject_bad_inputs_and_targets) ... ok
+test_routing (test_workflow.Api.test_routing) ... ok
+test_store_update_reopen_conflict_and_delete (test_workflow.Api.test_store_update_reopen_conflict_and_delete) ... ok
+test_valid_image_and_optional_ocr (test_workflow.Api.test_valid_image_and_optional_ocr) ... ok
+test_browser_python_parity (test_workflow.Reproducibility.test_browser_python_parity) ... ok
+test_csv_rank (test_workflow.Reproducibility.test_csv_rank) ... ok
+test_dataset_integrity_and_label_maturity (test_workflow.Reproducibility.test_dataset_integrity_and_label_maturity) ... ok
+test_duplicate_and_invalid_csv (test_workflow.Reproducibility.test_duplicate_and_invalid_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.561s
+
+OK
+Optional OCR read RL784251 for RL784251
+Matched browser and Python on 1365 demo records

@@ -1,0 +1,19 @@
+✔ all seven example routes (2.804799ms)
+✔ unknown, missing, weight boundaries, soft and hard checks (0.621283ms)
+✔ marketplace and amount do not affect score (0.207749ms)
+✔ history excludes later evidence, current case, unrelated aliases and demonstration rows (1.628538ms)
+✔ descriptor rejects blank frames and distinguishes dark and tan foreground on white (9.908262ms)
+✔ data tables and UI model agree with the Python exports (0.975225ms)
+✔ demo IDs, history consistency and demo anchor (94.049625ms)
+✔ offline bundle embeds current local sources and parses all scripts (4.394734ms)
+✔ CSV preserves quoted text, neutralizes formula prefixes, omits labels and personal fields (15.941802ms)
+✔ PIN context uses only earlier completed manual reviews and cannot change risk (0.965577ms)
+✔ offline video example is byte-identical to the WebM fixture (1.534442ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 382.466142

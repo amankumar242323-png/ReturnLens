@@ -1,0 +1,8 @@
+id,product,customer,category,channel,amount,reason,unit,sent,back,orders,returns,issues,week,original,observed,sim,accessories,condition,seal,quality
+TEST-100,Core wireless mouse,,Computing,Meesho,1299,Defective product,Present,198,194,18,2,0,1,RL704824,RL704824,0.91,Complete,Clear,Intact,Sample
+TEST-101,Studio wireless headphones,,Audio,Amazon,5499,Defective product,Present,510,469,24,9,1,3,RL704824,RL704824B,0.84,Complete,Clear,Intact,Sample
+TEST-102,Orbit Bluetooth speaker,,Audio,Myntra,2699,Defective product,Absent,1240,223,18,2,0,1,RL704824,,,Complete,Clear,Intact,Sample
+TEST-103,Nova smartphone,,Mobile,Myntra,21999,Wrong item delivered,Present,437,328,18,2,0,1,RL704824,RL704824E,0.39,Complete,Clear,Intact,Sample
+TEST-104,Flex running shoes,,Fashion,Amazon,3299,Size or fit,Present,870,853,18,2,0,1,,,0.86,Complete,Concern,Intact,Sample
+TEST-105,Air wireless earbuds,,Audio,Flipkart,2199,Defective product,Present,162,139,18,2,0,1,RL704824,RL704824,0.73,Missing,Clear,Intact,Sample
+TEST-106,Pulse smart watch,,Wearables,Flipkart,3499,Defective product,Present,286,280,18,2,0,1,RL704824,,,Complete,Clear,Intact,Poor

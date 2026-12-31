@@ -1,0 +1,46 @@
+RETURNLENS   /   Aman Kumar   /   MCA, IIIT Vadodara
+=====================================================
+
+Sabse pehle ZIP ko Extract All karo. Open_ReturnLens.html ko Chrome ya Edge
+mein open karo. Is mode mein Python, API key ya internet ki zarurat nahi hai.
+File preview mein buttons inactive ho sakte hain. Download karke browser mein kholo.
+
+2 minute ka demo
+----------------
+1. New return kholo. Item swap · Headphones select karo aur Continue dabao.
+2. Original ID aur return ID ka last character compare karo. Assess return dabao.
+   Warehouse QC dikhega. Score ka reason dekhne ke liye details kholo.
+3. Save return dabao. Return ID note karo. Record outcome mein "Confirmed
+   discrepancy" choose karo. Note mein "Second scan found another unit" likho.
+   Save outcome dabao. Activity log mein case ki history check karo.
+4. All returns mein ID search karo. Reopen case se correction try karo.
+   Sample data off karne par sirf tumhare banaye records dikhte hain.
+5. Ab Matching unit · Mouse ka naya case banao. Pickup checks par "Try
+   matching views" aur phir "Try item vs box" compare karo. Assess return
+   se pehle similarity dekho. Photo ka difference sirf recheck ka signal hai.
+6. Video ke liye headphones ke pickup checks mein Try packing clip dabao.
+   Headphones ya carton par pause karke Use current frame select karo.
+   Browser WebM support karta ho tab sample clip chalegi.
+7. Model lab mein 500 checks par Rule aur All inputs compare karo.
+   Fir checks 250 karo. Kitne cases miss hue aur kitne matching items hold hue?
+
+Padhne ka order
+---------------
+Project guide (app)   -> poora workflow
+notebooks/Return_Risk_Day_1.ipynb   -> Pandas basics
+notebooks/Return_Risk_Lab.ipynb     -> model, validation aur metrics
+docs/Workflow.md     -> input, decision, test, interview notes
+README.md            -> Python, SQL, API, training aur Docker commands
+
+Python database wala version
+-----------------------------
+Windows par Python 3.12 install ho to Start_Windows.bat double-click karo.
+Pehli baar packages ke liye internet chahiye. Local URL 127.0.0.1 port 8040.
+Server band karne ke liye terminal mein Ctrl+C. SQLite file data folder mein
+banegi. Hosted page, HTML file aur Python app ka storage alag hai.
+"This browser" ka matlab isi browser mein save. "Session only" mein tab band
+karne se pehle CSV export kar lo. CSV summary hai, photos ka backup nahi.
+
+Saara training data simulated hai. Sirf test IDs aur product photos use karo.
+Kisi ko fraud declare nahi kiya jaata. Actual payments ya live marketplace
+connections nahi hain. Refund approval ek simulated status hai.
